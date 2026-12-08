@@ -186,3 +186,22 @@ summary { cursor: pointer; font-weight: 600; color: var(--navy); }
   .grid-3, .grid-4 { grid-template-columns: 1fr; }
   .btn-ghost { margin: 10px 0 0; }
 }
+
+/* Catálogo (Etapa 19) */
+.titulo-pagina { color: var(--navy); font-size: clamp(1.7rem, 3.5vw, 2.4rem); margin: 0 0 8px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 24px; }
+.chip { padding: 6px 14px; border-radius: 999px; border: 1px solid var(--line); background: var(--white); text-decoration: none; color: var(--navy); font-size: .95rem; }
+.chip:hover, .chip.ativo { background: var(--navy); color: var(--white); border-color: var(--navy); }
+.oferta { display: flex; flex-direction: column; gap: 6px; }
+.oferta h3 { font-size: 1.05rem; }
+.oferta .loja { font-size: .9rem; }
+.oferta .valor { color: var(--ink); font-size: 1rem; }
+.oferta .preco { font-size: 1.5rem; font-weight: 800; color: var(--navy); }
+.oferta .de { text-decoration: line-through; color: var(--muted); }
+.selo-desc { background: var(--orange); color: var(--navy); border-radius: 8px; padding: 1px 8px; font-weight: 700; font-size: .85rem; }
+.oferta .btn { margin-top: auto; text-align: center; }
+.miudo { color: var(--muted); font-size: .82rem; margin: 4px 0 0; }
+.vazio { text-align: center; padding: 36px 24px; }
+a.cat { text-decoration: none; }
+a.cat:hover { border-color: var(--orange); }
+@media (max-width: 760px) { .ofertas.grid-3 { grid-template-columns: 1fr; } }
