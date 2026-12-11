@@ -1,0 +1,215 @@
+/* Landing page da Bússola das Ofertas (página inicial).
+   As demais páginas continuam usando assets/style.css. */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("fonts/montserrat-600.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("fonts/montserrat-800.woff2") format("woff2");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --navy: #102D46;
+  --navy-deep: #0A1F33;
+  --navy-line: #24527A;
+  --orange: #F5A623;
+  --white: #FFFFFF;
+  --paper: #F5F7FA;
+  --ink: #102D46;
+  --ink-soft: #4E6276;
+  --on-navy-soft: #B9C8D8;
+  --wa: #25D366;
+  --wa-ink: #06281A;
+  --tg: #2AABEE;
+  --tg-ink: #04263A;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  font-family: "Montserrat", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1.55;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+a { color: inherit; }
+
+.col {
+  width: 100%;
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Destaque */
+.hero {
+  background: var(--navy);
+  color: var(--white);
+  text-align: center;
+  padding: 40px 0 44px;
+  border-bottom: 4px solid var(--orange);
+}
+.hero-logo {
+  width: 104px;
+  height: 104px;
+  display: block;
+  margin: 0 auto 12px;
+}
+.brand-name {
+  margin: 0 0 18px;
+  font-weight: 800;
+  font-size: 15px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--on-navy-soft);
+}
+.hero h1 {
+  margin: 0;
+  font-weight: 800;
+  font-size: clamp(28px, 7.4vw, 38px);
+  line-height: 1.15;
+  letter-spacing: -.01em;
+}
+.hero h1 em {
+  font-style: normal;
+  color: var(--orange);
+}
+.hero .sub {
+  margin: 14px auto 28px;
+  max-width: 400px;
+  color: var(--on-navy-soft);
+  font-size: 16px;
+}
+
+/* Botões */
+.cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 58px;
+  padding: 14px 12px;
+  border-radius: 14px;
+  font-weight: 800;
+  font-size: clamp(14px, 4.1vw, 17px);
+  text-decoration: none;
+  transition: filter .15s ease;
+}
+.cta + .cta { margin-top: 12px; }
+.cta svg { width: 24px; height: 24px; flex: none; }
+.cta:hover { filter: brightness(1.06); }
+.cta:focus-visible { outline: 3px solid var(--white); outline-offset: 3px; }
+.cta-wa { background: var(--wa); color: var(--wa-ink); }
+.cta-tg { background: var(--tg); color: var(--tg-ink); }
+
+.trust {
+  margin: 16px 0 0;
+  font-size: 14px;
+  color: var(--on-navy-soft);
+}
+
+/* Conteúdo */
+.block { padding: 36px 0 0; }
+.block h2 {
+  margin: 0 0 14px;
+  font-weight: 800;
+  font-size: 20px;
+}
+.perks {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid #DDE4EC;
+}
+.perks li {
+  display: flex;
+  gap: 12px;
+  align-items: baseline;
+  padding: 14px 0;
+  border-bottom: 1px solid #DDE4EC;
+}
+.perks p { margin: 0; }
+.perks b { font-weight: 800; }
+.perks li::before {
+  content: "";
+  flex: none;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--orange);
+  transform: translateY(-2px);
+}
+.perks span { color: var(--ink-soft); }
+
+.safety {
+  margin: 0;
+  padding: 16px 18px;
+  border-left: 4px solid var(--orange);
+  background: var(--white);
+  border-radius: 0 12px 12px 0;
+  font-size: 15px;
+  color: var(--ink-soft);
+}
+.safety strong { color: var(--ink); font-weight: 800; }
+
+/* Rodapé */
+.foot {
+  margin-top: 44px;
+  background: var(--navy-deep);
+  color: var(--on-navy-soft);
+  text-align: center;
+  padding: 32px 0 36px;
+  font-size: 14px;
+}
+.social {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+.social a {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  border: 1.5px solid var(--navy-line);
+  color: var(--white);
+}
+.social a:hover, .social a:focus-visible { border-color: var(--orange); }
+.social a:focus-visible { outline: 2px solid var(--orange); outline-offset: 2px; }
+.social svg { width: 20px; height: 20px; fill: currentColor; }
+.foot-links { margin: 0 0 10px; }
+.foot-links a {
+  display: inline-block;
+  padding: 6px 8px;
+  color: var(--white);
+  text-decoration: none;
+}
+.foot-links a:hover { text-decoration: underline; }
+.foot small { font-size: 13px; }
+
+@media (min-width: 768px) {
+  .hero { padding: 64px 0 68px; }
+  .hero-logo { width: 120px; height: 120px; }
+  .block { padding-top: 48px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cta { transition: none; }
+}

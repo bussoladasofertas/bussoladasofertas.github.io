@@ -205,3 +205,13 @@ summary { cursor: pointer; font-weight: 600; color: var(--navy); }
 a.cat { text-decoration: none; }
 a.cat:hover { border-color: var(--orange); }
 @media (max-width: 760px) { .ofertas.grid-3 { grid-template-columns: 1fr; } }
+
+/* Vitrine pausada (dez/2026): as ofertas saem pelo WhatsApp e Telegram */
+.pausa { max-width: 520px; margin: 0 auto; text-align: center; padding: 8px 0 24px; }
+.pausa .lead { margin: 0 auto 24px; }
+.pausa .btn { display: flex; justify-content: center; width: 100%; margin: 0 0 12px; min-height: 56px; align-items: center; font-size: 1.05rem; }
+.btn-wa { background: #25D366; color: #06281A; }
+.btn-wa:hover { color: #06281A; }
+.btn-tg { background: #2AABEE; color: #04263A; }
+.btn-tg:hover { color: #04263A; }
+.pausa .voltar { display: inline-block; margin-top: 8px; padding: 8px; }
